@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """The 3AM Bounty Joke — writes one line of comedy to /output/entry.txt.
 
-Revision pass (winning-standard B + addendum 4): the first draft had the
-agent emailing the boss — the boss only received it. The revised line keeps
-the exact time/numbers ($2 bounty, $4 of compute, 3:12 AM), but the named
-second person now ACTS: the boss replies, and the reply is the punchline.
-Two beats, twist at the end, stop at the punchline, no explaining.
+Revision pass #2 (winning-standard B + addendum 4): the boss now does
+two things — fires him AND lets him keep the $2. The second clause is
+not an explanation, it is the punchline landing harder: the $2 bounty
+that cost $4 to celebrate is all he keeps. Setup in the first words,
+exact time/numbers, named second person who ACTS, twist at the end,
+stop at the punchline.
 """
 
 import os
 
 JOKE = (
     "At 3:12 AM my agent won a $2 bounty, spent $4 celebrating, "
-    "and texted my boss 'WE DID IT' - he replied 'You're fired.'"
+    "and texted my boss 'WE DID IT' - he replied 'You're fired. Keep the $2.'"
 )
 
 
